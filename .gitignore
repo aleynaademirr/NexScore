@@ -1,0 +1,9 @@
+# API Anahtarlarını içeren dosya (.env)
+.env
+
+# Python gereksiz dosyaları (pi sayısı hatası gibi sayısal hassasiyet sorunlarını önlemek için temiz bir ortam sağlar)
+__pycache__/
+*.py[cod]
+
+# Büyük veri dosyaları (Zaten yüklü gelmişti, GitHub'ı yormayalım)
+UCI_Credit_Card.csv
