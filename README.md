@@ -1,4 +1,4 @@
-# NexScore - Şeffaf Finansal Karar Destek Sistemi 🚀
+# NexScore - Şeffaf Finansal Karar Destek Sistemi 
 
 NexScore, kredi geçmişi sınırlı olan bireyler için graf tabanlı topluluk verisi, açıklanabilir yapay zeka (XAI) ve Gemini destekli çok ajanlı mimariyi (Agentic AI) bir araya getiren şeffaf bir finansal karar destek sistemidir.
 
